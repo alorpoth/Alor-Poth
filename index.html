@@ -1,0 +1,65 @@
+08.31 11:48 am
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <title>Alor Poth</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- হেডার -->
+  <header>
+    <div class="logo">Alor Poth</div>
+    <nav>
+      <ul>
+        <li><a href="#goals">আমাদের লক্ষ্য ও উদ্দেশ্য</a></li>
+        <li><a href="#projects">ডোনেশন এ তৈরি প্রকল্প</a></li>
+        <li><a href="#language">ভাষা</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- হিরো সেকশন -->
+  <section class="hero">
+    <h1>ডোনেট করুন</h1>
+    <button id="openPopup">ডোনেট করতে ক্লিক করুন</button>
+  </section>
+
+  <!-- পপআপ ফর্ম -->
+  <div id="donatePopup" class="popup">
+    <div class="popup-content">
+      <span class="close">&times;</span>
+      <h2>ডোনেশন ফর্ম</h2>
+      <form id="donationForm">
+        <input type="text" id="name" placeholder="আপনার নাম লিখুন" required>
+        <input type="text" id="phone" placeholder="মোবাইল নাম্বার লিখুন" required>
+        <input type="text" id="address" placeholder="ঠিকানা লিখুন" required>
+
+        <div class="amount-buttons">
+          <button type="button" data-amount="100">৳100</button>
+          <button type="button" data-amount="300">৳300</button>
+          <button type="button" data-amount="500">৳500</button>
+        </div>
+        <input type="text" id="amount" placeholder="ডোনেট এর পরিমাণ লিখুন" required>
+
+        <input type="text" id="trxid" placeholder="ট্রানজেকশন আইডি" required>
+        <select id="method" required>
+          <option value="">পেমেন্ট মেথড সিলেক্ট করুন</option>
+          <option value="Bkash">Bkash</option>
+          <option value="Nagad">Nagad</option>
+          <option value="Rocket">Rocket</option>
+        </select>
+
+        <input type="file" id="screenshot" accept="image/*">
+        <button type="submit">ডোনেট করুন</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ডোনেশন ডিটেইলস -->
+  <section id="donationDetails"></section>
+
+  <script src="script.js"></script>
+</body>
+</html>
